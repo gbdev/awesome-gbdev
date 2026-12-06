@@ -281,6 +281,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 - [evscript](https://github.com/eievui5/evscript) - A scripting language for the Game Boy, useful for enemy AI, dialogue, animations, and coroutines.
 - [evunit](https://github.com/eievui5/evunit) - A unit testing program for assembly code.
 - [opcode_count](https://github.com/rondnelson99/opcode_count) - Generates statistics on which CPU instructions are run the most often using Python and Emulicious
+- [rgbfmt](https://codeberg.org/grgrbrbr/rgbfmt) - Simple code formatter for RGBDS assembly
 
 #### Graphics utilities
 

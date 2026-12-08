@@ -225,6 +225,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 - [RGBDS](https://github.com/gbdev/rgbds) - Assembler and linker package. [Documentation](https://rgbds.gbdev.io).
 - [ASMotor](https://github.com/csoren/asmotor) - Assembler engine and development system targeting Game Boy, among other CPUs. Written by the original RGBDS author. [Documentation](https://github.com/asmotor/asmotor/tree/develop#further-reading).
 - [wla-dx](https://github.com/vhelin/wla-dx) - Yet Another GB-Z80/Z80/... Multi Platform Cross Assembler Package. [Documentation](http://www.villehelin.com/wla.txt).
+- [vasm](https://sun.hasenbraten.de/vasm/) - A portable and retargetable assembler, with source code [available by email](https://sun.hasenbraten.de/vasm/index.php?view=srcrel).
 
 ### Compilers
 
@@ -234,6 +235,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
   - [Documentation, links and tools](https://gbdk-2020.github.io/gbdk-2020/docs/api/docs_links_and_tools.html)
 - [Turbo Rascal Syntax Error](https://lemonspawn.com/turbo-rascal-syntax-error-expected-but-begin/) - Complete suite (IDE, compiler, programming language, resource editor) intended for developing games/demos for 8 / 16-bit line of computers, including the Game Boy and Game Boy Color.
 - [LLVM-Z80](https://github.com/llvm-z80/llvm-z80) † - A fork of LLVM with a backend for the Game Boy CPU (SM83), supporting the latest C standards and LLVM’s excellent optimizations.
+- [Z88DK](https://github.com/z88dk/z88dk) - A development kit (C compiler, assembler, linker, libraries) for Z80 family machines including the Game Boy SM83.
 
 #### Experimental/Proof of Concepts
 
@@ -259,6 +261,9 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 - [MetroBoy](https://github.com/aappleby/MetroBoy) - A playable, circuit-level simulation of an entire Game Boy.
 - [gbe-plus](https://github.com/shonumi/gbe-plus) - A recently rewritten emulator that has a large effort in preserving the functions of obscure accessories (such as IR link, Mobile Network GB, Barcode Boy, GB Printer, local and online GB Serial Link Cable, ... )
 - [Emulicious](https://emulicious.net/) - Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a [VS Code debug adapter](https://marketplace.visualstudio.com/items?itemName=emulicious.emulicious-debugger).
+
+- [bsnes](https://github.com/bsnes-emu/bsnes) - A multi-platform emulator Super Nintendo (Super Famicom) emulator with true Super Game Boy emulation (using the SameBoy core).
+- [higan](https://github.com/higan-emu/higan) - A multi-system emulator that includes proper Super Game Boy emulation.
 
 [Complete list of open source emulators](EMULATORS.md)
 

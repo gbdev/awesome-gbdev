@@ -281,11 +281,14 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 - [mgbdis](https://github.com/mattcurrie/mgbdis) - Game Boy ROM disassembler with RGBDS compatible output.
 - [ROM Header Utility](http://catskull.net/GB-Logo-Generator/) - An online tool to inspect and modify a ROM's header data, including the logo.
 - [romusage](https://github.com/bbbbbr/romusage) - Command line tool for estimating usage (free space) of Game Boy ROMs from a .map, .noi or ihx file. Works with GBDK-2020 and RGBDS.
+- [GB ROM layout explorer](https://codeberg.org/ISSOtm/gb-rom-layout-explorer) - A Rust program that lets you explore your RGBDS ROM's layout interactively.
 - [awake](https://github.com/devdri/awake) - Game Boy decompiler.
 - [Game Boy Text Tools](https://github.com/raphaklaus/gameboy-text-tools) - Set of tools for text manipulation and translation of Game Boy ROMs written in Node.js.
 - [evscript](https://github.com/eievui5/evscript) - A scripting language for the Game Boy, useful for enemy AI, dialogue, animations, and coroutines.
 - [evunit](https://github.com/eievui5/evunit) - A unit testing program for assembly code.
-- [opcode_count](https://github.com/rondnelson99/opcode_count) - Generates statistics on which CPU instructions are run the most often using Python and Emulicious
+- [opcode_count](https://github.com/rondnelson99/opcode_count) - Generates statistics on which CPU instructions are run the most often using Python and Emulicious.
+- [rgbenv](https://github.com/gbdev/rgbenv) - A version manager for RGBDS. Lets you switch between multiple versions of RGBDS to suit different projects.
+- [rgbobj](https://github.com/gbdev/rgbobj) - A Rust program that allows examining RGBDS object files ("RGB objects") in a human-friendly manner.
 
 #### Graphics utilities
 

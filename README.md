@@ -326,7 +326,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 - [GBSoundSystem](https://github.com/gbdev/GBSoundSystem) - A modernized audio driver for GameBoy Tracker (aka the Paragon 5 music player).
 - [hUGETracker](https://github.com/SuperDisk/hUGETracker) - A music tracker based on OpenMPT, focused on ease of use, compact output, and embeddability in homebrew games.
 - [CBT-FX](https://github.com/datguywitha3ds/CBT-FX) - A GBDK-2020 sound effect driver compatible with FX-Hammer sound effects.
-- [Furnace](https://github.com/tildearrow/furnace) - Multi-system chiptune tracker with Game Boy support, compatible with DefleMask modules.
+- [Furnace](https://github.com/tildearrow/furnace) - Multi-System tracker with Game Boy support (VGM Output, Requires an external driver).
 
 ## Programming
 

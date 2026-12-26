@@ -63,3 +63,5 @@
 | [esp-gbx](https://github.com/zhing2006/esp-gbx) ‡ | C++ | GB, GBC and GBA emulator for ESP32-P4, ESP32-S31 and ESP32-C5 boards, with an interpreter and a RISC-V JIT written from scratch |
 | [Press Any](https://github.com/thisjustin816/press-any) ‡ | Swift | iPhone emulator built on SameBoy for making and testing games. Keeps every ROM revision and patch of a game together and carries saves across them ([App Store](https://apps.apple.com/us/app/press-any-retro-game-emulator/id6819330326)). |
 | [node-mgba](https://github.com/ARISE-Foundation/node-mgba) ‡ | TypeScript, C | Headless, scriptable Game Boy, GBC and GBA emulator for Node.js built on libmgba, with a built-in web GUI. |
+
+| [SkyEmu](https://github.com/skylersaleh/SkyEmu) | C | Cross-platform GB, GBC, GBA and DS emulator with a built-in debugger, also runs in the browser via WebAssembly |

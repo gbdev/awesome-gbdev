@@ -64,3 +64,5 @@
 | [Press Any](https://github.com/thisjustin816/press-any) ‡ | Swift | iPhone emulator built on SameBoy for making and testing games. Keeps every ROM revision and patch of a game together and carries saves across them ([App Store](https://apps.apple.com/us/app/press-any-retro-game-emulator/id6819330326)). |
 | [node-mgba](https://github.com/ARISE-Foundation/node-mgba) ‡ | TypeScript, C | Headless, scriptable Game Boy, GBC and GBA emulator for Node.js built on libmgba, with a built-in web GUI. |
 | [Olive](https://github.com/0x000NULL/olive) † | Rust | Game Boy and Game Boy Color emulator for Windows, macOS and Linux that needs no boot ROM. Passes Blargg's cpu_instrs, timing and sound tests, every Mooneye acceptance test for the hardware it emulates, dmg-acid2, cgb-acid2 and rtc3test. |
+
+| [SkyEmu](https://github.com/skylersaleh/SkyEmu) | C | Cross-platform GB, GBC, GBA and DS emulator with a built-in debugger, also runs in the browser via WebAssembly |

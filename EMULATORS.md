@@ -12,6 +12,7 @@
 | [gnuboy](https://github.com/rofl0r/gnuboy) | C | ANSI C |
 | [PlutoBoy](https://github.com/RossMeikleham/PlutoBoy) | C | Cross platform (Windows, OSX, Linux/Unix, Android, iOS, Web Browsers, and Sony PSP) emulator |
 | [SuperGameHerm](https://github.com/foxkit-us/supergameherm) | C 11 | Cross platform emulator |
+| [SkyEmu](https://github.com/skylersaleh/SkyEmu) | C | Cross platform Game Boy, Game Boy Color, Game Boy Advance and Nintendo DS emulator. |
 | [Castor](https://github.com/kosinw/Castor) | C#, Monogame |
 | [GameYob](https://github.com/Drenn1/GameYob) | C++, C# | GB, GBC emulator for Nintendo DS/3DS |
 | [jgilchrist](https://github.com/jgilchrist/emulator) | C++ |

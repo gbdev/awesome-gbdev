@@ -308,6 +308,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 - [Superfamiconv](https://github.com/Optiroc/SuperFamiconv) - Flexible and composable tile graphics converter supporting Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Mega Drive and PC Engine formats.
 - [Tessarium](https://joelj.itch.io/tessarium) ‡ - Tile-first pixel art level editor with linked tile editing, shared tilesets, and live unique tile and colours-per-tile budget checks for Game Boy and Game Boy Color backgrounds.
 - [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) - Free and open-source pixel art editor with indexed palettes and tilemap support, useful for Game Boy graphics.
+- [Tiled](https://github.com/mapeditor/tiled) - General purpose tile map editor with support for tile layers, object layers and image layers, widely used for Game Boy level design.
 
 #### Hardware and ROM utilities
 

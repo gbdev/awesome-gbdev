@@ -316,6 +316,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 - [Game Boy LCD sniffing](https://github.com/svendahlstrand/game-boy-lcd-sniffing) - Sniff your Game Boy's LCD using a logic analyzer.
 - [swapdump](https://github.com/sanqui/swapdump) - Diagnostic utility for Game Boy flashcarts.
 - [Gameboy-LinkUp](https://github.com/JustinLloyd/Gameboy-LinkUp) - Game Boy LinkUp serial cable networking project.
+- [FlashGBX](https://github.com/lesserkuma/FlashGBX) - A tool to read and write Game Boy and Game Boy Advance cartridges, save data and flash cartridges using the GBxCart RW and other compatible devices.
 
 #### Music drivers and trackers
 
